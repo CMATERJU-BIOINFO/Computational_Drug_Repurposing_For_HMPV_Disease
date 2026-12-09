@@ -1,4 +1,4 @@
-# Can MD simulation of protein-ligand docking identify potential targets for HMPV drug repurposing?[
+# Can MD simulation of protein-ligand docking identify potential targets for HMPV drug repurposing?
 
 # Abstract
 <p align="justify">
