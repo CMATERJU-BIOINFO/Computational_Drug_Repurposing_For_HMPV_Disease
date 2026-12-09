@@ -12,13 +12,13 @@ Human Metapneumovirus (HMPV), a widespread respiratory virus, remains a consider
 
 # Files to run:
 <p align="justify">
-1. <b>Detection of Spreader Nodes:</b> Run Spreader_Node_Selection.py --> Input/Output Folder: Final outputs
+1. <b>Detection of Spreader Nodes:</b> Run Spreader_Node_Selection.py --> Input/Output Folder: Final_outputs.
 </p> 
 <p align="justify">
-2. <b>Mapping of Spreaders to Drugs in DrugBank:</b> Run Drug_Drugbank_Selection.py --> Input/Output Folder: Spreader Node Detection & Gene-Drug Mapping (DrugBank & DGIDB).
+2. <b>Mapping of Spreaders to Drugs in DrugBank:</b> Run Drug_Drugbank_Selection.py --> Input/Output Folder: Final_outputs.
 </p> 
 <p align="justify">
-3. <b>Mapping of Spreaders to Drugs in DGIdb:</b> Run Spreader_Drug_Mapping_DgiDB.py --> Input/Output Folder: Spreader Node Detection & Gene-Drug Mapping (DrugBank & DGIDB).
+3. <b>Selection of Threshold:</b> Run Node_W_Edge_W_Threshold_Selection.py --> Input/Output Folder: Final_outputs.
 </p> 
 
 # Docking
@@ -27,11 +27,17 @@ Human Metapneumovirus (HMPV), a widespread respiratory virus, remains a consider
 <b>Software used : </b>
 </p>
 <p align="justify">
-  1. AutoDock Tool version 1.5.7 
+  1. Hex 6.0 CUDA  
 </p>
 <p align="justify">
-  2. BIOVIA Discovery Studio 2020
+  2. AutoDock Vina 1.5.7
+</p>
+
+# Molecular Dynamics Simulations
+
+<p align="justify">
+<b>Software used : </b>
 </p>
 <p align="justify">
-  The pdb files for the protein and ligands structures are present in the "Docking_files.zip" folder. The files generated post docking are also present in the respective ligand folders.
+  1. GROMACS 2021.5 with GPU acceleration enabled via CUDA 
 </p>
