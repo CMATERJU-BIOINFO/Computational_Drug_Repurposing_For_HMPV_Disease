@@ -15,8 +15,11 @@ Human Metapneumovirus (HMPV), a widespread respiratory virus, remains a consider
 1. <b>Human metapneumovirus Proteins with AA Sequences Obtained from UniProt (strain CAN97-83) (HMPV)</b>--> Path: Final_outputs\uniprotkb_hmpv.xlsx.
 </p> 
 <p align="justify">
-2. <b>Verified Human Proteins with AA Sequences Obtained from UniProt</b> Path: Final_outputs\uniprotkb_human.xlsx.
+2. <b>Verified Human Proteins with AA Sequences Obtained from UniProt</b>--> Path: Final_outputs\uniprotkb_human.xlsx.
 </p> 
+<p align="justify">
+Both of the datasets are provides as inputs to the PPI-Detect. Results are addded in Final_outputs folder.
+</p>
 
 # Files to run:
 <p align="justify">
