@@ -1,0 +1,3 @@
+low threshold|1037824.794252181
+medium threshold|1508044.2996130972
+high threshold|1978263.8049740135

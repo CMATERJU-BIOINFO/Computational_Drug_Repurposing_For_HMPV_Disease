@@ -1,0 +1,2 @@
+P27448|DB12010|Humans|Fostamatinib|-6.9
+P18846|DB00852|Humans|Pseudoephedrine|-4.2
