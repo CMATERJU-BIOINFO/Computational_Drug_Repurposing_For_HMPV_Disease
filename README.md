@@ -10,6 +10,14 @@ Human Metapneumovirus (HMPV), a widespread respiratory virus, remains a consider
 <!--<img width="1712" height="974" alt="image" src="https://github.com/user-attachments/assets/23be795e-1742-49aa-9f8d-cec3e6f082af"/> -->
 <img width="1069" height="601" alt="image" src="https://github.com/user-attachments/assets/69c251bd-4a18-47fb-9c90-b0b1fd0a62d3" />
 
+# Datasets:
+<p align="justify">
+1. <b>Human metapneumovirus Proteins with AA Sequences Obtained from UniProt (strain CAN97-83) (HMPV)</b>--> Path: Final_outputs\uniprotkb_hmpv.xlsx.
+</p> 
+<p align="justify">
+2. <b>Verified Human Proteins with AA Sequences Obtained from UniProt</b> Path: Final_outputs\uniprotkb_human.xlsx.
+</p> 
+
 # Files to run:
 <p align="justify">
 1. <b>Detection of Spreader Nodes:</b> Run Spreader_Node_Selection.py --> Input/Output Folder: Final_outputs.
